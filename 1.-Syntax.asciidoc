@@ -1,0 +1,5 @@
+DML Syntax is :
+
+<Print> : Write text 
+<CMD> : Execute system command
+<Exit /> : Exit the DML File
